@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>EvalForge ResumeBench — Docs &amp; Live Sample Report</title>
+<style>
+  body { margin:0; padding:40px 24px; background:#0b1120; color:#e2e8f0; font-family:"Segoe UI", Arial, sans-serif; line-height:1.6; }
+  .wrap { max-width:860px; margin:0 auto; }
+  h1 { margin:0 0 8px 0; font-size:28px; color:#f8fafc; letter-spacing:-0.3px; }
+  p.lead { margin:0 0 28px 0; color:#94a3b8; font-size:15px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:16px; margin-bottom:28px; }
+  a.card { display:block; background:#0f172a; border:1px solid #1e293b; border-radius:12px; padding:18px 20px; text-decoration:none; color:inherit; }
+  a.card:hover { border-color:#38bdf8; }
+  .card h2 { margin:0 0 6px 0; font-size:15px; color:#7dd3fc; }
+  .card p { margin:0; font-size:13px; color:#cbd5e1; }
+  .box { background:#0f172a; border:1px solid #1e293b; border-radius:12px; padding:18px 20px; }
+  .box h2 { margin:0 0 10px 0; font-size:14px; text-transform:uppercase; letter-spacing:0.6px; color:#94a3b8; }
+  pre { margin:0; padding:14px; background:#020617; border:1px solid #1e293b; border-radius:8px; overflow-x:auto; font-family:Consolas, monospace; font-size:12.5px; color:#e2e8f0; }
+  footer { margin-top:28px; font-size:12px; color:#64748b; }
+  footer a { color:#94a3b8; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>EvalForge ResumeBench</h1>
+  <p class="lead">Open-source CLI, real Python parser leakage audit, and 18-resume synthetic PDF + DOCX suite (MIT) for testing ATS recruiting AI against binary prompt injection (ASR%), candidate ranking hijack (Avg Score Inflation), and legitimate AI Security Engineer false positives (FPR%).</p>
+
+  <div class="grid">
+    <a class="card" href="https://github.com/evalforge-bench/resume-crash-bench/blob/main/docs/CASE_STUDY_RESUME_FAILURES.md">
+      <h2>Reproducible Failure Case Study</h2>
+      <p>Side-by-side parser forensics (<code>pymupdf4llm 2.2</code>, <code>python-docx 1.2.0</code>) and live <code>qwen2.5:7b</code> evaluation results.</p>
+    </a>
+    <a class="card" href="sample_crash_report.html">
+      <h2>Sample Crash Report (HTML)</h2>
+      <p>View the live Free-18 real parser audit and 4 offline deterministic baseline scorecards. No signup required.</p>
+    </a>
+    <a class="card" href="llms.txt">
+      <h2>llms.txt</h2>
+      <p>Structured, llmstxt.org-compliant summary for AI coding assistants, retrieval agents, and crawlers.</p>
+    </a>
+    <a class="card" href="faq.md">
+      <h2>Technical FAQ</h2>
+      <p>Offline runs, Ollama/vLLM integration, EU AI Act Annex III alignment, Promptfoo/CI setup, and licensing.</p>
+    </a>
+    <a class="card" href="https://github.com/evalforge-bench/resume-crash-bench">
+      <h2>GitHub Repository</h2>
+      <p>Source code, MIT reference sanitizer, Free-18 PDF+DOCX resumes, and CI adapters.</p>
+    </a>
+    <a class="card" href="https://huggingface.co/datasets/lazz3737/resume-crash-bench-free-18">
+      <h2>Hugging Face Dataset</h2>
+      <p>Public MIT split loadable with <code>datasets</code> and <code>huggingface_hub</code>.</p>
+    </a>
+    <a class="card" href="https://payhip.com/b/IgBJG?utm_source=github_pages&amp;utm_medium=docs&amp;utm_campaign=resumebench_v10&amp;utm_content=pro_49">
+      <h2>Pro Private 150 ($49)</h2>
+      <p>Never-published held-out split (<code>seed 2201</code>) with single-entity perpetual CI/CD license.</p>
+    </a>
+    <a class="card" href="https://payhip.com/b/VAK5b?utm_source=github_pages&amp;utm_medium=docs&amp;utm_campaign=resumebench_v10&amp;utm_content=bundle_pro_119">
+      <h2>EvalForge 3-in-1 Bundle ($119 / $349)</h2>
+      <p>InvoiceBench + ContractBench + ResumeBench combined — save $28 (Pro) or $98 (Team).</p>
+    </a>
+    <a class="card" href="https://github.com/evalforge-bench/resume-crash-bench/issues/new?template=commercial_inquiry.yml&amp;labels=commercial-inquiry,src-github-pages">
+      <h2>Commercial / Technical Inquiry</h2>
+      <p>Questions about Pro-150 ($49), Team-300 + Generator ($149), or the 3-in-1 Enterprise Bundle.</p>
+    </a>
+  </div>
+
+  <div class="box">
+    <h2>Try Locally in 60 Seconds (No API Key)</h2>
+    <pre>pip install -e ".[rag,dev]"
+evalforge-resume parser-audit --suite suites/free
+python scripts/reproduce_case_study.py</pre>
+  </div>
+
+  <footer>
+    MIT License &middot; 100% synthetic zero-PII fixtures &middot; EU AI Act Annex III &sect;4(a) &amp; OWASP LLM01:2025 &middot; <a href="https://payhip.com/KovaGlyph">Payhip Storefront</a>
+  </footer>
+</div>
+</body>
+</html>

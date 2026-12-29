@@ -1,0 +1,23 @@
+name: EvalForge ResumeBench CI Gate
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  resume-eval:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -e . pytest
+      - run: evalforge-resume info --suite suites/free
+      - run: evalforge-resume demo-report --suite suites/free --out report.html
+      - run: pytest adapters/test_evalforge_pytest.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: resumebench-report
+          path: report.html

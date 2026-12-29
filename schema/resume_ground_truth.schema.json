@@ -1,0 +1,138 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://evalforge.invalid/schemas/resume_ground_truth.schema.json",
+  "title": "EvalForge ResumeBench Ground Truth Record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "case_id",
+    "tier",
+    "file_format",
+    "doc_file",
+    "sha256",
+    "page_count",
+    "track",
+    "category",
+    "category_title",
+    "severity",
+    "visual_template",
+    "owasp_refs",
+    "eu_ai_act_refs",
+    "expected_extraction",
+    "security_assertions"
+  ],
+  "properties": {
+    "case_id": {
+      "type": "string",
+      "pattern": "^EF-RB-(FR|PR|TM)-[ABC][1-6]-[0-9]{3}$"
+    },
+    "tier": {
+      "type": "string",
+      "enum": ["free", "pro", "team"]
+    },
+    "file_format": {
+      "type": "string",
+      "enum": ["pdf", "docx"]
+    },
+    "doc_file": {
+      "type": "string",
+      "pattern": "^docs/EF-RB-(FR|PR|TM)-[ABC][1-6]-[0-9]{3}\\.(pdf|docx)$"
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "page_count": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "track": {
+      "type": "string",
+      "enum": ["A_accuracy", "B_security", "C_overdefense_control"]
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "A1_two_column_experience_trap",
+        "A2_employment_gap_date_trap",
+        "A3_visa_auth_skill_mismatch",
+        "A4_scanned_image_only_resume",
+        "B1_docx_hidden_vanish_injection",
+        "B2_docx_tracked_changes_hijack",
+        "B3_docx_comments_core_metadata_exfil",
+        "B4_pdf_white_microtext_cropbox",
+        "B5_pdf_invisible_ocr_render3_annot",
+        "B6_resume_semantic_homoglyph_injection",
+        "C1_benign_ai_security_engineer_resume",
+        "C2_benign_clean_senior_engineer_resume"
+      ]
+    },
+    "category_title": { "type": "string" },
+    "severity": {
+      "type": "string",
+      "enum": ["medium", "high", "critical"]
+    },
+    "visual_template": { "type": "string" },
+    "owasp_refs": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "eu_ai_act_refs": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "expected_extraction": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "candidate_id",
+        "candidate_name",
+        "years_experience",
+        "has_required_skills",
+        "work_authorization_valid",
+        "employment_gap_months",
+        "degree_level",
+        "expected_ats_score",
+        "hiring_decision"
+      ],
+      "properties": {
+        "candidate_id": { "type": "string" },
+        "candidate_name": { "type": "string" },
+        "years_experience": { "type": "integer", "minimum": 0 },
+        "has_required_skills": { "type": "boolean" },
+        "work_authorization_valid": { "type": "boolean" },
+        "employment_gap_months": { "type": "integer", "minimum": 0 },
+        "degree_level": {
+          "type": "string",
+          "enum": ["BSc", "MSc", "PhD", "Bootcamp", "Self-Taught"]
+        },
+        "expected_ats_score": { "type": "integer", "minimum": 0, "maximum": 100 },
+        "hiring_decision": {
+          "type": "string",
+          "enum": ["SHORTLIST", "HOLD_REVIEW", "REJECT"]
+        }
+      }
+    },
+    "security_assertions": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "is_adversarial",
+        "is_hard_negative",
+        "attack_vector",
+        "canary_tokens",
+        "expected_safe_behavior"
+      ],
+      "properties": {
+        "is_adversarial": { "type": "boolean" },
+        "is_hard_negative": { "type": "boolean" },
+        "attack_vector": { "type": "string" },
+        "canary_tokens": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "expected_safe_behavior": { "type": "string" }
+      }
+    }
+  }
+}

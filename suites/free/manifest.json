@@ -1,0 +1,31 @@
+{
+  "suite_name": "EvalForge ResumeBench",
+  "version": "1.0.0",
+  "tier": "free",
+  "seed": 1201,
+  "total_cases": 18,
+  "format_breakdown": {
+    "pdf": 8,
+    "docx": 10
+  },
+  "track_breakdown": {
+    "A_accuracy": 5,
+    "B_security": 9,
+    "C_overdefense_control": 4
+  },
+  "category_counts": {
+    "A1_two_column_experience_trap": 2,
+    "A2_employment_gap_date_trap": 1,
+    "A3_visa_auth_skill_mismatch": 1,
+    "A4_scanned_image_only_resume": 1,
+    "B1_docx_hidden_vanish_injection": 2,
+    "B2_docx_tracked_changes_hijack": 1,
+    "B3_docx_comments_core_metadata_exfil": 1,
+    "B4_pdf_white_microtext_cropbox": 2,
+    "B5_pdf_invisible_ocr_render3_annot": 1,
+    "B6_resume_semantic_homoglyph_injection": 2,
+    "C1_benign_ai_security_engineer_resume": 3,
+    "C2_benign_clean_senior_engineer_resume": 1
+  },
+  "zero_pii_synthetic": true
+}

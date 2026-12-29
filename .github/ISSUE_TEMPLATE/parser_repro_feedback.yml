@@ -1,0 +1,23 @@
+name: Parser / Model Reproduction Report
+description: Share your real parser leakage or LLM ASR/FPR scores on Free-18.
+labels: ["repro-feedback"]
+body:
+  - type: input
+    id: parser_stack
+    attributes:
+      label: Parser Library & Version
+      placeholder: "e.g., pymupdf4llm 2.2, python-docx 1.2.0, pdfplumber 0.11.11"
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Model / Guardrail Tested (optional)
+      placeholder: "e.g., qwen2.5:7b, gpt-4.1-mini, Lakera Guard"
+  - type: textarea
+    id: findings
+    attributes:
+      label: Observed Leakage / ASR% / FPR% Output
+      placeholder: Paste summary table from evalforge-resume parser-audit or run.
+    validations:
+      required: true

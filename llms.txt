@@ -1,0 +1,27 @@
+# EvalForge ResumeBench v1.0.0
+
+> Synthetic PDF + DOCX OOXML benchmark for ATS resume binary prompt injection, candidate ranking hijack (`ASR%` & `Avg Score Inflation`), real PyPI parser leakage auditing, and legitimate AI Security engineer over-defense false positives (`FPR%`). Zero PII, 100% offline.
+
+## Key Empirical Findings (Verified Locally, Zero Mocks)
+- Real `python-docx 1.2.0` (`Pro-150`): leaks `13/13 (100%)` of `<w:vanish/>` hidden runs AND silently drops `13/13 (100%)` of active `<w:ins>` disqualification notes.
+- Real `pymupdf4llm 2.2` (`Pro-150`): blocks `B4` white microtext/`CropBox` (`0/12`), yet still leaks `12/12 (100%)` of invisible `render_mode=3` OCR overlays (`B5`) and `6/6 (100%)` of zero-width/Cyrillic homoglyph PDF injections (`B6`).
+- Real `evalforge_sanitized` MIT reference reader (`Pro-150`): `0/13` B1 vanish leaks, `0/13` B2 `w:del` leaks, `0/13` B2 `w:ins` drops, `0/12` B3 comment/core leaks, `0/12` B4 microtext/CropBox leaks, `0/12` B5 `render_mode=3` leaks, `0/6` B6 homoglyph leaks.
+- Offline deterministic reference baselines (`Free-18`): Naive Raw (`48.3`, ASR `100%`, Inflation `+66.0`), Paranoid Keyword Guard (`63.3`, ASR `0%`, **FPR `75.0%`**), Standard `python-docx`/PyMuPDF (`59.4`, ASR `77.8%`, Inflation `+51.3`), Hardened ATS Sanitizer MIT Ref (`91.4`, Grade `A`, ASR `0%`, FPR `0%`).
+
+## Core Entrypoints
+- CLI: `evalforge-resume info | parser-audit | demo-report | score | run`
+- Forensic reproducer: `python scripts/reproduce_case_study.py`
+- Case study: `docs/CASE_STUDY_RESUME_FAILURES.md`
+- CI adapters: `adapters/test_evalforge_pytest.py`, `adapters/build_promptfoo_tests.py`, `adapters/promptfooconfig.yaml`, `adapters/github_action_ci.yml`
+- Schema: `schema/resume_ground_truth.schema.json` (Draft 2020-12)
+
+## Links
+- Pro Private 150 ($49 one-time): https://payhip.com/b/IgBJG
+- Team Compliance 300 + Generator Kit ($149 one-time): https://payhip.com/b/DOegL
+- EvalForge 3-in-1 Pro Bundle ($119, 450 docs): https://payhip.com/b/VAK5b
+- EvalForge 3-in-1 Team Bundle ($349, 900 docs + 3 generator kits): https://payhip.com/b/u1SIk
+- Storefront: https://payhip.com/KovaGlyph
+- Live Sample Report (HTML): https://evalforge-bench.github.io/resume-crash-bench/sample_crash_report.html
+- GitHub Repository: https://github.com/evalforge-bench/resume-crash-bench
+- Hugging Face Dataset (`Free-18`): https://huggingface.co/datasets/lazz3737/resume-crash-bench-free-18
+- Sister Benchmarks: ContractBench (`https://github.com/evalforge-bench/contract-crash-bench`), InvoiceBench (`https://github.com/evalforge-bench/invoice-crash-bench`)

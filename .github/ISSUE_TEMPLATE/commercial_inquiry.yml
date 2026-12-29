@@ -1,0 +1,27 @@
+name: Commercial / Enterprise Licensing Inquiry
+description: Ask about private Pro-150 / Team-300 ResumeBench tiers, EU AI Act Annex III documentation, or custom ATS rubrics.
+labels: ["commercial-inquiry"]
+body:
+  - type: dropdown
+    id: tier
+    attributes:
+      label: Interested Tier
+      options:
+        - Pro Private 150 ($49 one-time)
+        - Team Compliance 300 + Generator Kit ($149 one-time)
+        - EvalForge 3-in-1 Bundle (Invoice + Contract + Resume)
+        - Custom ATS rubric or multilingual pool
+    validations:
+      required: true
+  - type: textarea
+    id: use_case
+    attributes:
+      label: ATS Stack & Evaluation Goals
+      placeholder: Describe your parser stack (pymupdf4llm, python-docx, OCR, LLM) and timeline.
+    validations:
+      required: true
+  - type: input
+    id: contact
+    attributes:
+      label: Preferred Reply Channel (optional)
+      placeholder: Leave blank to reply on GitHub, or provide a work email/handle.

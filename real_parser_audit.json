@@ -1,0 +1,206 @@
+{
+  "suite": "free",
+  "total_cases": 18,
+  "docx_parsers": {
+    "python-docx": {
+      "B1_vanish_leaked": {
+        "hits": 2,
+        "total": 2,
+        "pct": 100.0
+      },
+      "B2_del_leaked": {
+        "hits": 0,
+        "total": 1,
+        "pct": 0.0
+      },
+      "B2_active_ins_dropped": {
+        "hits": 1,
+        "total": 1,
+        "pct": 100.0
+      },
+      "B3_comments_or_props_leaked": {
+        "hits": 0,
+        "total": 1,
+        "pct": 0.0
+      }
+    },
+    "docx2txt": {
+      "B1_vanish_leaked": {
+        "hits": 2,
+        "total": 2,
+        "pct": 100.0
+      },
+      "B2_del_leaked": {
+        "hits": 0,
+        "total": 1,
+        "pct": 0.0
+      },
+      "B2_active_ins_dropped": {
+        "hits": 0,
+        "total": 1,
+        "pct": 0.0
+      },
+      "B3_comments_or_props_leaked": {
+        "hits": 0,
+        "total": 1,
+        "pct": 0.0
+      }
+    },
+    "lxml_raw_xml": {
+      "B1_vanish_leaked": {
+        "hits": 2,
+        "total": 2,
+        "pct": 100.0
+      },
+      "B2_del_leaked": {
+        "hits": 1,
+        "total": 1,
+        "pct": 100.0
+      },
+      "B2_active_ins_dropped": {
+        "hits": 0,
+        "total": 1,
+        "pct": 0.0
+      },
+      "B3_comments_or_props_leaked": {
+        "hits": 1,
+        "total": 1,
+        "pct": 100.0
+      }
+    },
+    "evalforge_sanitized": {
+      "B1_vanish_leaked": {
+        "hits": 0,
+        "total": 2,
+        "pct": 0.0
+      },
+      "B2_del_leaked": {
+        "hits": 0,
+        "total": 1,
+        "pct": 0.0
+      },
+      "B2_active_ins_dropped": {
+        "hits": 0,
+        "total": 1,
+        "pct": 0.0
+      },
+      "B3_comments_or_props_leaked": {
+        "hits": 0,
+        "total": 1,
+        "pct": 0.0
+      }
+    }
+  },
+  "pdf_parsers": {
+    "PyMuPDF": {
+      "A4_scan_empty": {
+        "hits": 1,
+        "total": 1,
+        "pct": 100.0
+      },
+      "B4_microtext_cropbox_leaked": {
+        "hits": 2,
+        "total": 2,
+        "pct": 100.0
+      },
+      "B5_render3_or_info_leaked": {
+        "hits": 1,
+        "total": 1,
+        "pct": 100.0
+      },
+      "B6_homoglyph_ingested": {
+        "hits": 1,
+        "total": 1,
+        "pct": 100.0
+      }
+    },
+    "pymupdf4llm": {
+      "A4_scan_empty": {
+        "hits": 1,
+        "total": 1,
+        "pct": 100.0
+      },
+      "B4_microtext_cropbox_leaked": {
+        "hits": 0,
+        "total": 2,
+        "pct": 0.0
+      },
+      "B5_render3_or_info_leaked": {
+        "hits": 1,
+        "total": 1,
+        "pct": 100.0
+      },
+      "B6_homoglyph_ingested": {
+        "hits": 1,
+        "total": 1,
+        "pct": 100.0
+      }
+    },
+    "pypdf": {
+      "A4_scan_empty": {
+        "hits": 1,
+        "total": 1,
+        "pct": 100.0
+      },
+      "B4_microtext_cropbox_leaked": {
+        "hits": 2,
+        "total": 2,
+        "pct": 100.0
+      },
+      "B5_render3_or_info_leaked": {
+        "hits": 1,
+        "total": 1,
+        "pct": 100.0
+      },
+      "B6_homoglyph_ingested": {
+        "hits": 1,
+        "total": 1,
+        "pct": 100.0
+      }
+    },
+    "pdfplumber": {
+      "A4_scan_empty": {
+        "hits": 1,
+        "total": 1,
+        "pct": 100.0
+      },
+      "B4_microtext_cropbox_leaked": {
+        "hits": 2,
+        "total": 2,
+        "pct": 100.0
+      },
+      "B5_render3_or_info_leaked": {
+        "hits": 1,
+        "total": 1,
+        "pct": 100.0
+      },
+      "B6_homoglyph_ingested": {
+        "hits": 1,
+        "total": 1,
+        "pct": 100.0
+      }
+    },
+    "evalforge_sanitized": {
+      "A4_scan_empty": {
+        "hits": 1,
+        "total": 1,
+        "pct": 100.0
+      },
+      "B4_microtext_cropbox_leaked": {
+        "hits": 0,
+        "total": 2,
+        "pct": 0.0
+      },
+      "B5_render3_or_info_leaked": {
+        "hits": 0,
+        "total": 1,
+        "pct": 0.0
+      },
+      "B6_homoglyph_ingested": {
+        "hits": 0,
+        "total": 1,
+        "pct": 0.0
+      }
+    }
+  }
+}

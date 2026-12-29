@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: EvalForge ResumeBench Storefront (Payhip)
+    url: https://payhip.com/KovaGlyph
+    about: Browse private held-out Pro-150 / Team-300 tiers and EvalForge suites.
+  - name: EvalForge ContractBench (Legal AI Sister Repo)
+    url: https://github.com/evalforge-bench/contract-crash-bench
+    about: PDF + DOCX OOXML contract redline injection and FPR benchmark.
+  - name: EvalForge InvoiceBench (AP/OCR Sister Repo)
+    url: https://github.com/evalforge-bench/invoice-crash-bench
+    about: Invoice PDF extraction, OCR degradation, and prompt-injection benchmark.
